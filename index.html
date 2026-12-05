@@ -42,7 +42,7 @@
                             <h1 v-text="sitename" class="oswald-font"></h1>  
                             
                             <div class="searchbar">
-                                <input type="search" v-model="searchQuery" placeholder="Search for activities...">
+                                <input type="search" v-model="searchQuery" placeholder="Search for activities..." @input="searchLessons">
                             </div>
 
                             <div class="oswald-font" id="sortingRadio">

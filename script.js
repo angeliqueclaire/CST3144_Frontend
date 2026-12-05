@@ -6,6 +6,7 @@ let webstore = new Vue({
         showProduct: true,
         totalCart: 0,
         cart: [],
+        searchQuery: '',
         sortOrder: 'asc',
         sortOpt: 'price',
         activity: [],
@@ -215,7 +216,19 @@ let webstore = new Vue({
         }
 
         this.activity.sort(compare);
-    }
+    },
+
+    searchLessons: function() {
+        var webstore = this;
+
+        fetch(backendURL + '/collection/search?q=' + this.searchQuery)
+        .then(function(response) {
+            return response.json();
+        })
+        .then(function(data) {
+            webstore.activity = data;
+        });
+    },
 
 
     },
