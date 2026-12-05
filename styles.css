@@ -150,6 +150,20 @@ html {
     font-size: 700%;
 }
 
+/* SEARCH-----------------------*/
+
+.searchbar {
+    position: relative;
+    width: 50%;
+    padding-bottom: 2%;
+}
+
+.searchbar input[type="search"] {
+    height: 20%;
+    border: none;
+    background-color: #753830;
+    color: #ffd5a0;
+}
 
 /* MAIN PART ----------------------- */
 
