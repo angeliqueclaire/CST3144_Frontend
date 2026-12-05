@@ -42,8 +42,13 @@ html {
     padding: 0.6%;
 }
 
+#gotoCheckout h3:nth-child(1) {
+    padding-right: 10%;
+}
+
 .logo {
     width: 20%;
+    padding-left: 30%;
 }
 
 #gotoCheckout button {
@@ -547,5 +552,31 @@ input::placeholder  {
     color: red;
 }
 
+/*TEACHER PAGE --------------------------*/
 
+.TeacherInfo {
+    background-color: red;
+    padding-left: 8%;
+    padding-top: 2%;
+}
 
+.TeacherInfo h2 {
+    font-size: 400%;
+    color: black;
+}
+
+.TeacherInfo p {
+    font-family: "Oswald", sans-serif;
+    color: black;
+    font-optical-sizing: auto;
+    font-weight: 300;
+    text-transform: uppercase;
+    font-size: 150%;
+}
+
+.teacher-cards {
+    position: relative;
+    gap: 2%;
+    margin-top: 2%;
+    background-color: #5d1d14;
+}

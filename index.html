@@ -16,8 +16,13 @@
         <div id="app" class="productpage">
             
             <nav id ="gotoCheckout" class="oswald-font">
-                <h3>home</h3>
+                <button class="oswald-font">
+                    Home
+                </button>
                 <img src="https://cst3144-backend-e38z.onrender.com/aftrnestLOGO.png" class="logo">
+                <button v-on:click="showTeachers()" class="oswald-font">
+                    Teachers
+                </button>
                 <button v-on:click="showCheckout" class="oswald-font" v-if="cartItemCount > 0">
                     <span class="fa-solid fa-cart-shopping"></span>
                     cart {{ cartItemCount }}
@@ -109,7 +114,7 @@
             </div>
 
             
-            <div v-else class="checkoutpage">
+            <div v-else-if="!showTeacherPage" class="checkoutpage">
                 <div class="shape2"></div>
                 <header class="oswald-font">
                     <div class="shape"></div>
@@ -186,6 +191,17 @@
                 </main>
             </div>
 
+            <div v-if="showTeacherPage" class="TeacherInfo">
+                <h2 class="oswald-font">Our Teachers</h2>
+                <p>Meet our experienced and dedicated teachers who are passionate about education.</p>
+
+                <div class="teacher-cards">
+                    <div v-for="teacher in teachers" :key="teacher.id" class="teacher-card">
+                        <img v-bind:src="'https://cst3144-backend-e38z.onrender.com/' + teacher.image">
+                        <h3 class="oswald-font">{{ teacher.firstname }} {{ teacher.lastname }}</h3>
+                    </div>
+                </div>
+            </div>
         
 
         </div>

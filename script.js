@@ -4,12 +4,14 @@ let webstore = new Vue({
     data: {
         sitename: 'Activities',
         showProduct: true,
+        showTeacherPage: false,
         totalCart: 0,
         cart: [],
         searchQuery: '',
         sortOrder: 'asc',
         sortOpt: 'price',
         activity: [],
+        teachers: [],
         user: {
             email: '',
             firstName: '',
@@ -45,6 +47,15 @@ let webstore = new Vue({
                     )
                 }
             )
+        fetch(backendURL + "/collection/teachers").then(
+            function(response) {
+                response.json().then(
+                    function(json) {
+                        webstore.teachers = json;
+                    }
+                )
+            }
+        )
     },
 
     methods: {
@@ -76,7 +87,19 @@ let webstore = new Vue({
             if (this.cart.length == 0) {
                 this.showProduct = !this.showProduct;
             }
+            this.showProduct = false;
+            this.showTeacherPage = false;
         },  
+        showTeachers: function() {
+            if (this.showTeacherPage) {
+                this.showTeacherPage = false;
+                this.showProduct = true;
+            }
+            else {
+                this.showTeacherPage = true;
+                this.showProduct = false;
+            }
+        },
         validateForm: function() {
             if (!this.errors) {
                 alert("Please enter valid personal information.");
