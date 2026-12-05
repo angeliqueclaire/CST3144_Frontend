@@ -41,6 +41,10 @@
                         <div class="bgBrown">
                             <h1 v-text="sitename" class="oswald-font"></h1>  
                             
+                            <div class="searchbar">
+                                <input type="search" v-model="searchQuery" placeholder="Search for activities">
+                            </div>
+
                             <div class="oswald-font" id="sortingRadio">
                                 <label class="radio" id="sortby">
                                     <h3 class="oswald-font">sort by</h3>
@@ -128,17 +132,17 @@
                         
                         <h2 id="title" class="oswald-font">Order Information</h2>
                         <div id="userOrder">
-                            <p><input type="text" v-model="order.country" placeholder="country/region"></p>
-                            <p><input type="text" v-model="order.address" placeholder="address"></p>
+                            <p><input type="text" v-model.trim="order.country" placeholder="country/region"></p>
+                            <p><input type="text" v-model.trim="order.address" placeholder="address"></p>
                             <p>
-                                <select v-model="order.city" class="city-select">
+                                <select v-model.trim="order.city" class="city-select">
                                     <option disabled value="">City</option>
                                     <option v-for="city in cityOptions" v-bind:value="city.value">
                                         {{ city.text }}
                                     </option>
                                 </select>
                             </p>
-                            <p><input type="text" v-model="order.postalCode" placeholder="zip/postal code"></p>
+                            <p><input type="text" v-model.trim="order.postalCode" placeholder="zip/postal code"></p>
                         </div>
                         <button id="checkoutbt"  v-if="errors" v-on:click="submitForm" class="league-spartan-font">
                             Checkout
