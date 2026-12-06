@@ -575,8 +575,27 @@ input::placeholder  {
 }
 
 .teacher-cards {
-    position: relative;
-    gap: 2%;
+    gap: 10%;
+    width: 50%;
     margin-top: 2%;
     background-color: #5d1d14;
+}
+
+.teacher-card {
+    display: block;
+    position: relative;
+    justify-content: space-around;
+    background-color: #310600;
+    height: 50%;
+    width: 100%;
+}
+
+.teacher-card img {
+    display: inline-block;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    width: 30%;
+    padding-right: 2%;
+    transform: scale(1.035);
+    transform-origin: center center;
 }

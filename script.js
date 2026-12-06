@@ -285,6 +285,7 @@ let webstore = new Vue({
                             location: item.location,
                             price: item.price,
                             quantity: 1,
+                            teacher: item.teacher,
                             availableInventory: item.availableInventory
                         };
                     }

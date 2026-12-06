@@ -96,7 +96,9 @@
                                     
                                     <p>Location: {{x.location}}</p>
                                     <p>Price: AED {{x.price}}</p>
+                                    <p>Teacher: {{x.teacher}}</p>
                                     <p>Available Inventory: {{x.availableInventory}}</p>
+                                    
                                 </div>
                             </div>
                             <div id="buttonsCart">
@@ -197,7 +199,7 @@
 
                 <div class="teacher-cards">
                     <div v-for="teacher in teachers" :key="teacher.id" class="teacher-card">
-                        <img v-bind:src="'https://cst3144-backend-e38z.onrender.com/' + teacher.image">
+                        <img v-bind:src=" 'https://cst3144-backend-e38z.onrender.com/' + teacher.image">
                         <h3 class="oswald-font">{{ teacher.firstname }} {{ teacher.lastname }}</h3>
                     </div>
                 </div>
