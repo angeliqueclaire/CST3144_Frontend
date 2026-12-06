@@ -100,6 +100,14 @@ let webstore = new Vue({
                 this.showProduct = false;
             }
         },
+
+        searchTeacher: function(teacher) {
+            this.searchQuery = teacher.firstname + " " + teacher.lastname;
+            this.showProduct = true;
+            this.showTeacherPage = false;
+
+            this.searchLessons();
+        },
         validateForm: function() {
             if (!this.errors) {
                 alert("Please enter valid personal information.");

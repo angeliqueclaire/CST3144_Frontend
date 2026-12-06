@@ -196,9 +196,10 @@
             <div v-if="showTeacherPage" class="TeacherInfo">
                 <h2 class="oswald-font">Our Teachers</h2>
                 <p>Meet our experienced and dedicated teachers who are passionate about education.</p>
+                
 
                 <div class="teacher-cards">
-                    <div v-for="teacher in teachers" :key="teacher.id" class="teacher-card">
+                    <div v-on:click="searchTeacher(teacher)" v-for="teacher in teachers" :key="teacher.id" class="teacher-card">
                         <img v-bind:src=" 'https://cst3144-backend-e38z.onrender.com/' + teacher.image">
                         <h3 class="oswald-font">{{ teacher.firstname }} {{ teacher.lastname }}</h3>
                         <h4 class="oswald-font">Lessons:</h4>

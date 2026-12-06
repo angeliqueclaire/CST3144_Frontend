@@ -559,13 +559,26 @@ input::placeholder  {
 /*TEACHER PAGE --------------------------*/
 
 .TeacherInfo {
-    background-color: red;
+    background-color: none;
     padding-left: 8%;
+    padding-top: 2%;
 }
 
 .TeacherInfo h2 {
     font-size: 400%;
     color: black;
+}
+
+.TeacherInfo h3 {
+    color: white;
+    padding-top: 2%;
+    font-size: 200%;
+}
+
+.TeacherInfo h4 {
+    color: #af7d76;
+    padding-bottom: 2%;
+    font-size: 120%;
 }
 
 .TeacherInfo p {
@@ -585,14 +598,14 @@ input::placeholder  {
     width: 90%;
     margin-top: 2%;
     margin-bottom: 2%;
-    background-color: #5d1d14;
+    background-color: none;
 }
 
 .teacher-card {
     position: relative;
     padding: 2%;
     justify-content: space-around;
-    background-color: #ffffff;
+    background-color: #5d1d14;
     height: 50%;
     width: 27%;
 }
@@ -609,7 +622,6 @@ input::placeholder  {
 }
 
 .teacher-card ul {
-    color: black;
     list-style-type: none;
     display: flex;
     flex-direction: row;
@@ -617,8 +629,15 @@ input::placeholder  {
 }
 
 .teacher-card ul li {
-    font-size: 80%;
-    padding: 1%;
+    font-size: 90%;
+    padding: 2%;
     background-color: #c1ff72;
     border-radius: 5px;
+    color: #5d1d14;
+}
+
+.teacher-card:hover {
+    transform: translate(-10px, -10px);
+    transition: transform 0.3s ease-in-out;
+    box-shadow: 15px 14px  #a3631a7d;
 }
