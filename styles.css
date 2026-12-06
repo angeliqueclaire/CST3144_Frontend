@@ -201,14 +201,18 @@ figure img {
     padding-left: 5%;
 }       
 
-#details h2{
+#details h2 {
     font-size: 200%;
 } 
 
-#details2{
+#details2 {
     font-size: 90%;
 } 
 
+#details2 p:nth-child(3):hover {
+    color: #ff751f;
+} 
+    
 #remaining {
     position: absolute;
     color: #fff3e4;
@@ -575,6 +579,9 @@ input::placeholder  {
 }
 
 .teacher-cards {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-start;
     gap: 10%;
     width: 50%;
     margin-top: 2%;
@@ -584,8 +591,9 @@ input::placeholder  {
 .teacher-card {
     display: block;
     position: relative;
+    padding: 2%;
     justify-content: space-around;
-    background-color: #310600;
+    background-color: #ffffff;
     height: 50%;
     width: 100%;
 }
@@ -598,4 +606,8 @@ input::placeholder  {
     padding-right: 2%;
     transform: scale(1.035);
     transform-origin: center center;
+}
+
+.teacher-card ul {
+    color: black;
 }
