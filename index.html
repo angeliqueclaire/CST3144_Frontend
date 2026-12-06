@@ -202,9 +202,8 @@
                         <img v-bind:src=" 'https://cst3144-backend-e38z.onrender.com/' + teacher.image">
                         <h3 class="oswald-font">{{ teacher.firstname }} {{ teacher.lastname }}</h3>
                         <h4 class="oswald-font">Lessons:</h4>
-                        <p class="arimo-font">{{ teacher.lessons }}</p>
                         <ul>
-                            <li v-for="lesson in teacher.lessons" :key="lesson">
+                            <li v-for="lesson in teacher.lessons" :key="lesson" class="arimo-font">
                                 {{ lesson }}
                             </li>
                         </ul>

@@ -561,7 +561,6 @@ input::placeholder  {
 .TeacherInfo {
     background-color: red;
     padding-left: 8%;
-    padding-top: 2%;
 }
 
 .TeacherInfo h2 {
@@ -582,27 +581,28 @@ input::placeholder  {
     display: flex;
     flex-wrap: wrap;
     justify-content: flex-start;
-    gap: 10%;
-    width: 50%;
+    gap: 3%;
+    width: 90%;
     margin-top: 2%;
+    margin-bottom: 2%;
     background-color: #5d1d14;
 }
 
 .teacher-card {
-    display: block;
     position: relative;
     padding: 2%;
     justify-content: space-around;
     background-color: #ffffff;
     height: 50%;
-    width: 100%;
+    width: 27%;
 }
 
 .teacher-card img {
     display: inline-block;
     flex-wrap: wrap;
+    flex-direction: row;
     justify-content: space-around;
-    width: 30%;
+    width: 100%;
     padding-right: 2%;
     transform: scale(1.035);
     transform-origin: center center;
@@ -610,4 +610,15 @@ input::placeholder  {
 
 .teacher-card ul {
     color: black;
+    list-style-type: none;
+    display: flex;
+    flex-direction: row;
+    gap: 2%;
+}
+
+.teacher-card ul li {
+    font-size: 80%;
+    padding: 1%;
+    background-color: #c1ff72;
+    border-radius: 5px;
 }
